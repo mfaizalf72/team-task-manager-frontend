@@ -4,7 +4,7 @@ A full-stack Team Task Manager web application where users can create projects, 
 
 ## Live Links
 
-- Frontend: Add your Vercel link here
+- Frontend: https://team-task-manager-frontend-delta.vercel.app
 - Backend: https://team-task-manager-backend-production-886c.up.railway.app
 
 ## Features
